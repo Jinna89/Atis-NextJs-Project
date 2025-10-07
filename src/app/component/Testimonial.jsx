@@ -7,6 +7,7 @@ async function getData() {
 }
 
 const Testimonial = async () => {
+  const data = await getData();
   return (
     <div>
       <section>
